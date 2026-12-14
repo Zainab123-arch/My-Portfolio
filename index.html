@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Zainab Saeed, a 3rd year Software Engineering student at UET Taxila.">
+  <meta name="theme-color" content="#12151c">
+  <title>Zainab Saeed — Portfolio</title>
+
+  <!-- Tiny built-in favicon so the browser doesn't ask for a missing favicon.ico -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312151c'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='34' font-weight='700' text-anchor='middle' fill='%237fdbca'%3EZ%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="editor-bar">
+    <div class="editor-dots" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+    <span class="editor-path">zainab-saeed / portfolio / index.html</span>
+  </div>
+
+  <div class="nav-wrap">
+    <a href="#home" class="logo">Zainab<span class="dot">.</span>dev</a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navTabs">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-tabs" id="navTabs" aria-label="Main navigation">
+      <a href="#home" class="tab active">home.html</a>
+      <a href="#about" class="tab">about.html</a>
+      <a href="#education" class="tab">education.json</a>
+      <a href="#skills" class="tab">skills.css</a>
+      <a href="#projects" class="tab">projects.js</a>
+      <a href="#experience" class="tab">experience.md</a>
+      <a href="#contact" class="tab">contact.html</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO (HOME) ============ -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="eyebrow">// currently learning</p>
+      <h1 class="hero-title">
+        <!-- Screen readers read the full text; the typing animation below is visual only -->
+        <span class="visually-hidden">Hi, I'm Zainab.</span>
+        <span id="typedText" aria-hidden="true"></span><span class="cursor" aria-hidden="true">|</span>
+      </h1>
+      <p class="hero-sub">
+        My name is Zainab Saeed. I'm a 3rd year Software Engineering student
+        at UET Taxila, building projects and my first portfolio along the way.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+      <p class="hero-links">
+        <!-- TODO: replace "your-username" with your real GitHub username -->
+        <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/zainab-saeed-996859323/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </div>
+
+    <div class="hero-visual">
+      <!-- Profile picture. If images/profile.jpg is missing, script.js shows the illustrated avatar (images/avatar.svg) instead. -->
+      <div class="avatar" id="avatar">
+        <img src="images/profile.jpg" alt="Portrait of Zainab Saeed" width="620" height="775" decoding="async">
+        <img class="avatar-fallback" src="images/avatar.svg" alt="Illustrated avatar" width="320" height="400" decoding="async">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about-section" id="about">
+    <div class="section-head">
+      <p class="eyebrow">// about</p>
+      <h2>Who I am</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm Zainab Saeed, a 3rd year Software Engineering student at
+          UET Taxila. I enjoy building small, practical applications that
+          solve real problems — from desktop tools to database-backed
+          systems — and I'm currently rounding that out with front-end
+          skills like HTML, CSS, and JavaScript.
+        </p>
+        <p>
+          This portfolio is a place to bring my academic projects together
+          in one spot, track what I'm learning, and give people an easy way
+          to see my work and get in touch.
+        </p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-row"><span>Name</span><strong>Zainab Saeed</strong></div>
+        <div class="about-card-row"><span>Department</span><strong>Software Engineering</strong></div>
+        <div class="about-card-row"><span>Study</span><strong>BS Software Engineering, 3rd Year</strong></div>
+        <div class="about-card-row"><span>University</span><strong>UET Taxila</strong></div>
+        <div class="about-card-row"><span>Status</span><strong>Learning &amp; building</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="education-section" id="education">
+    <div class="section-head">
+      <p class="eyebrow">// education</p>
+      <h2>Where I've studied</h2>
+    </div>
+    <ol class="timeline">
+      <li class="timeline-item current">
+        <span class="timeline-date">Present</span>
+        <h3>BS Software Engineering</h3>
+        <p>UET Taxila — 3rd year, currently in 5th semester</p>
+      </li>
+      <li class="timeline-item">
+        <span class="timeline-date">2024</span>
+        <h3>FSc</h3>
+        <p>KIPS</p>
+      </li>
+      <li class="timeline-item">
+        <span class="timeline-date">2022</span>
+        <h3>Matric</h3>
+        <p>Sir Syed Educational Institution</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills-section" id="skills">
+    <div class="section-head">
+      <p class="eyebrow">// skills</p>
+      <h2>What I'm working with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="skill-tag">languages</span>
+        <h3>Programming Languages</h3>
+        <ul class="chip-list">
+          <li>C++</li><li>Java</li><li>Python</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <span class="skill-tag">web</span>
+        <h3>Web Technologies</h3>
+        <ul class="chip-list">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <span class="skill-tag">tools</span>
+        <h3>Tools &amp; Technologies</h3>
+        <ul class="chip-list">
+          <li>Git</li><li>VS Code</li><li>Oracle SQL</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <span class="skill-tag">foundations</span>
+        <h3>Other Skills</h3>
+        <ul class="chip-list">
+          <li>OOP</li><li>DBMS</li><li>DSA</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="projects-section" id="projects">
+    <div class="section-head">
+      <p class="eyebrow">// projects</p>
+      <h2>Academic projects</h2>
+      <p class="section-note">Coursework and self-driven builds, no internship yet — this is where I've been practicing.</p>
+    </div>
+
+    <!-- Filter buttons (handled in script.js) -->
+    <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="java" aria-pressed="false">Java</button>
+      <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+      <button type="button" class="filter-btn" data-filter="cpp" aria-pressed="false">C++</button>
+    </div>
+    <p class="filter-status" id="filterStatus" role="status" aria-live="polite">Showing all 4 projects</p>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <!-- Project preview images live in images/ (housing-society.png, address-book.png, queue-token.png, unit-converter.png).
+           To use a real screenshot later, just replace the matching file and keep the same name. -->
+
+      <article class="project-card" data-tech="python">
+        <div class="project-thumb has-image">
+          <img src="images/housing-society.png" alt="Screenshot of the Al-Noor Housing Society Management System dashboard" width="1800" height="900" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <h3>Housing Society Management System</h3>
+          <p>A management system for handling housing society records and operations.</p>
+          <div class="project-tags" role="group" aria-label="Technologies used"><span>Python</span><span>Oracle</span></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-tech="java">
+        <div class="project-thumb has-image">
+          <img src="images/address-book.png" alt="Preview of the Java Address Book application with a contacts table and details form" width="1800" height="900" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <h3>Java Address Book Application</h3>
+          <p>A desktop application for storing and managing contact information.</p>
+          <div class="project-tags" role="group" aria-label="Technologies used"><span>Java</span></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-tech="java">
+        <div class="project-thumb has-image">
+          <img src="images/queue-token.png" alt="Preview of the Queue Token System showing the token now being served and the waiting queue" width="1800" height="900" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <h3>Queue Token System</h3>
+          <p>A token-based queue management system with a JavaFX interface.</p>
+          <div class="project-tags" role="group" aria-label="Technologies used"><span>JavaFX</span></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-tech="cpp">
+        <div class="project-thumb has-image">
+          <img src="images/unit-converter.png" alt="Preview of the C++ Unit Converter running in a terminal" width="1800" height="900" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <h3>Unit Converter</h3>
+          <p>A C++ tool for converting between common units of measurement.</p>
+          <div class="project-tags" role="group" aria-label="Technologies used"><span>C++</span></div>
+        </div>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="experience-section" id="experience">
+    <div class="section-head">
+      <p class="eyebrow">// experience</p>
+      <h2>Academic experience</h2>
+      <p class="section-note">No internship yet — my experience so far comes from academic projects.</p>
+    </div>
+    <ul class="experience-list">
+      <li><span class="exp-name">Housing Society Management System</span><span class="exp-tech">Python, Oracle</span></li>
+      <li><span class="exp-name">Java Address Book Application</span><span class="exp-tech">Java</span></li>
+      <li><span class="exp-name">Queue Token System</span><span class="exp-tech">JavaFX</span></li>
+      <li><span class="exp-name">Unit Converter (C++)</span><span class="exp-tech">C++</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact-section" id="contact">
+    <div class="section-head">
+      <p class="eyebrow">// contact</p>
+      <h2>Let's talk</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Have feedback on this project, or want to connect? Reach out through any of these.</p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:zainabsaeed492@gmail.com">zainabsaeed492@gmail.com</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/zainab-saeed-996859323/" target="_blank" rel="noopener noreferrer">linkedin.com/in/zainab-saeed-996859323</a></li>
+          <!-- TODO: replace "your-username" with your real GitHub username (here and in the text) -->
+          <li><span>GitHub</span><a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">github.com/your-username</a></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" aria-describedby="nameError">
+        <span class="field-error" id="nameError" aria-live="polite"></span>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" aria-describedby="emailError">
+        <span class="field-error" id="emailError" aria-live="polite"></span>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Send me a message" aria-describedby="messageError"></textarea>
+        <span class="field-error" id="messageError" aria-live="polite"></span>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form-note">// no server needed — this opens your email app with the message ready to send</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Built by Zainab Saeed — Web Engineering Lab, Assignment 1. &copy; <span id="year">2026</span></p>
+</footer>
+
+<!-- Back to top button (appears after scrolling down) -->
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top">&uarr;</a>
+
+<script src="script.js"></script>
+</body>
+</html>
